@@ -16,6 +16,27 @@ This year, I'm thrilled to be working on a variety of full-stack projects utiliz
 
 ## 🚀 Projects
 
+### 📊 StackSense – AI Infrastructure Monitoring for Python  
+**StackSense** is an AI monitoring toolkit for Python that helps developers **track token usage, latency, cost, and provider performance** across their applications. It wraps existing AI clients with **minimal integration overhead**, turning invisible model spend into **clear, actionable analytics** through dashboards, exports, and alerts.  
+
+**Key Features:**  
+- **Drop-in client monitoring** with a lightweight integration for existing Python AI workflows  
+- **Multi-provider tracking** across OpenAI, Anthropic, Google, Cohere, Groq, Pinecone, ElevenLabs, and more  
+- **Real-time analytics** for usage, latency, spend, and provider-level cost breakdowns  
+- **Developer tooling** including CLI commands, dashboards, alerts, exports, and framework middleware  
+
+**Tech Stack:**  
+- **Core SDK:** Python 3.9+, Pydantic, Requests, Rich  
+- **Data Layer:** SQLAlchemy, SQLite, PostgreSQL  
+- **Dashboard & CLI:** Flask, Click, Plotly, Pandas  
+- **Integrations:** OpenAI, Anthropic, Gemini, Mistral, Cohere, Groq, Pinecone, ElevenLabs, Replicate  
+- **Framework Support:** FastAPI, Flask, Django  
+- **Other:** Webhooks, CSV/JSON exports, decorator API, self-hosted analytics  
+
+
+🔗 [GitHub Repo](https://github.com/Abdulkvng/stacksense) 
+
+---
 
 
 ### 🌍 Lingo – AI-Powered Language Learning Platform  
@@ -79,6 +100,7 @@ A **lightweight, high-performance URL shortening service** with **click-tracking
 
 ## 📈 Current Focus
 - Designing **scalable microservices** for AI applications  
+- Building **monitoring and observability tooling** for production AI systems  
 - Experimenting with **low-latency inference** in production AI systems  
 - Building **educational technology tools** with **gamified learning mechanics**  
 - Optimizing **data pipelines** for real-time analytics  
@@ -110,6 +132,5 @@ LinkedIn: Abdulrahman Sadiq
 📫 How to reach me:
 - Email: abdulkvng@gmail.com
 - LinkedIn: https://www.linkedin.com/in/abdulrahman-sadiq/
-
 
 
