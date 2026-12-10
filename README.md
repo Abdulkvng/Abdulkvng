@@ -1,6 +1,6 @@
 # Abdulrahman Sadiq
 
-I build AI infrastructure and developer tools. Computer Science & Business Administration at USC.
+**Product engineer.** I build and ship across the stack, from web and iOS apps to AI gateways and developer tools. Computer Science & Business Administration at USC.
 
 [Portfolio](https://kvng.dev/) · [LinkedIn](https://www.linkedin.com/in/abdulrahman-sadiq/)
 
