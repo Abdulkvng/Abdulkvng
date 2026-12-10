@@ -1,6 +1,6 @@
 # Abdulrahman Sadiq
 
-**Product engineer.** I build and ship across the stack, from web and iOS apps to AI gateways and developer tools. Computer Science & Business Administration at USC.
+I build software end to end, from the first prototype to production.
 
 [Portfolio](https://kvng.dev/) · [LinkedIn](https://www.linkedin.com/in/abdulrahman-sadiq/)
 
