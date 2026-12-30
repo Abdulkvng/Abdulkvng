@@ -1,6 +1,6 @@
-# Abdulrahman (Abdul) Sadiq
+# Abdulrahman Sadiq
 
-I'm Abdul Sadiq. I build software end to end, from the first prototype to production.
+I build software end to end, from the first prototype to production.
 
 [kvng.dev](https://kvng.dev/) · [LinkedIn](https://www.linkedin.com/in/abdulrahman-sadiq/)
 
