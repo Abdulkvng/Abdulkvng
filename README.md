@@ -52,4 +52,4 @@ At **Mercury**, I worked on internal AI and MCP gateways. I built the MCP gatewa
 | <img src="assets/profile/capital-one.png" alt="" width="38" height="26"> &nbsp; **Capital One** | Software Engineering Intern |
 | <img src="assets/profile/seo.png" alt="" width="38" height="26"> &nbsp; **SEO (Sponsors for Educational Opportunity)** | Software Development & Product Management Intern |
 
-[More about my work](https://kvng.dev/#work)
+[More about my work](https://kvng.dev/about/) · [Open source](https://abdulkvng.github.io/)
